@@ -2,7 +2,6 @@
 
 # q7xk
 
-**Open-source software, systems, and the web.**
 
 [GitHub](https://github.com/q7xk) · [Projects](https://github.com/q7xk?tab=repositories)
 
