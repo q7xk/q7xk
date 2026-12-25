@@ -2,49 +2,36 @@
 
 # q7xk
 
-### somewhere between code and chaos.
+**Open-source software, systems, and the web.**
 
-open source · privacy · linux · browsers · the open web
-
-<br>
-
-<a href="https://github.com/q7xk">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-</a>
-<a href="https://opensource.org/">
-  <img src="https://img.shields.io/badge/Open%20Source-181717?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source">
-</a>
-<a href="https://kernel.org/">
-  <img src="https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-</a>
+[GitHub](https://github.com/q7xk) · [Projects](https://github.com/q7xk?tab=repositories)
 
 </div>
 
 ---
 
-### `about`
+## About
 
-I build **open-source software** around things I find interesting.
+I'm an independent developer interested in building software and understanding how it works.
 
-Mostly **Linux, browsers, privacy and the open web** — with a tendency to turn random ideas into actual projects.
+My main interests are Linux, operating systems, systems programming, privacy, browsers, and the open web. I work on projects ranging from low-level experiments to user-facing applications, with a focus on keeping software practical, transparent, and under the user's control.
 
-I care about software that is understandable, inspectable and gives the user control.
+## Current interests
 
----
+- Operating-system and kernel development
+- Rust, C, and systems programming
+- Linux and alternative computing environments
+- Privacy-respecting software
+- Browsers and open web technologies
 
-### `interests`
-
-`Open Source` · `Privacy` · `Linux` · `Browsers` · `Free Software`
-
----
-### `stack`
+## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,kotlin,bash" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=rust,c,cpp,kotlin,bash" alt="Rust, C, C++, Kotlin, Bash">
   <br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,astro" alt="Web">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,astro" alt="HTML, CSS, JavaScript, TypeScript, Astro">
   <br>
-  <img src="https://skillicons.dev/icons?i=linux,arch,git,github" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=linux,arch,git,github" alt="Linux, Arch Linux, Git, GitHub">
   <img src="https://cdn.simpleicons.org/android/3DDC84" height="48" alt="Android">
 </p>
 
@@ -52,13 +39,6 @@ I care about software that is understandable, inspectable and gives the user con
 
 <div align="center">
 
-
-<br>
-
-`build things · break things · understand why`
-
-<br><br>
-
-**q7xk**
+[Browse my repositories](https://github.com/q7xk?tab=repositories)
 
 </div>
